@@ -68,4 +68,4 @@ A BibTeX entry for LaTeX users is
 
 ## Funding
 
-This research constitutes a contribution to the project OptimESM, which has received funding from the European Union’s Horizon Europe research and innovation programme under grant agreement No 101081193.
+This research constitutes a contribution to the project OptimESM, which has received funding from the European Union’s Horizon Europe research and innovation programme under grant agreement No 101081193 and was supported by the RIKEN Global Commons Project ‘Planetary Resilience Science for Safeguarding the Global Commons’.
